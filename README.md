@@ -41,5 +41,5 @@ Ensure you have Python 3.9 or higher installed on your machine.
 
 ### 2. Clone Repository
 ```bash
-git clone [https://github.com/your-username/network_hack_game.git](https://github.com/your-username/network_hack_game.git)
-cd network_hack_game
+git clone [https://github.com/tanishabiswas-coder/CSP-Node-Hacking-Game.git]
+cd CSP-Node-Hacking-Game
